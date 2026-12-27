@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-// Beschreibt, was diese Website technisch tut (Stand Oktober 2026). Kommt ein
+// Beschreibt, was diese Website technisch tut (Stand Dezember 2026). Kommt ein
 // neuer Dienst dazu (Video, Karte, Formular, Analyse), muss er hier rein.
 // Vor dem Go-live rechtlich pruefen lassen und mit dem BFP klaeren, ob eine
 // kirchliche Datenschutzordnung statt der DSGVO gilt (Art. 91 DSGVO).
@@ -43,11 +43,12 @@ export default function Datenschutz() {
             <h2>Das Wichtigste in Kürze</h2>
             <p>
               Du kannst unsere Website besuchen, ohne Angaben über dich zu machen.
-              Wir setzen keine Cookies, nutzen kein Kontaktformular und binden
-              keine Inhalte ein, die beim Laden der Seite Daten an Dritte
-              schicken. Schriften und Kartenausschnitt liegen auf unserem eigenen
-              Server. Daten fließen an andere Anbieter erst, wenn du selbst auf
-              einen Link zu ihnen klickst.
+              Wir setzen keine Cookies und nutzen kein Kontaktformular. Schriften
+              und Kartenausschnitt liegen auf unserem eigenen Server. Beim Besuch
+              der Seite verarbeiten nur unser Hoster Vercel und unser
+              Statistikdienst PostHog Daten in unserem Auftrag (siehe unten).
+              Alle anderen Anbieter erhalten erst Daten, wenn du selbst auf einen
+              Link zu ihnen klickst.
             </p>
 
             <h2>Hosting und Server-Logfiles</h2>
@@ -89,6 +90,25 @@ export default function Datenschutz() {
               Rechtsgrundlage ist unser berechtigtes Interesse an einer
               funktionierenden und gut nutzbaren Website (Art. 6 Abs. 1 lit. f
               DSGVO).
+            </p>
+            {/* Vor dem Go-live pruefen: Auftragsverarbeitungsvertrag (DPA) mit
+                PostHog abgeschlossen, Cookieless tracking im Projekt aktiv */}
+            <p>
+              Außerdem verwenden wir PostHog, um zu sehen, über welche Wege
+              Menschen zu uns finden und ob ihnen die Website beim ersten Besuch
+              hilft. Anbieter ist PostHog Inc., USA. Die Daten werden auf Servern
+              in der EU gespeichert. PostHog arbeitet bei uns ohne Cookies und
+              speichert nichts auf deinem Gerät. Erfasst werden aufgerufene
+              Seiten, Herkunftsseite und Kampagnenkennung im Link, Gerätetyp,
+              Browser, ungefährer Standort sowie Klicks auf Route, Telefon, E-Mail,
+              WhatsApp, Instagram, Livestream und Anmeldung. Um Besuche eines Tages
+              zusammenzuzählen, bildet PostHog aus IP-Adresse, Browserkennung,
+              Website und Datum einen anonymisierten Kennwert, der täglich
+              wechselt. Wir erstellen keine Personenprofile und messen nicht, ob du
+              das Spendenfenster öffnest oder welche Glaubensthemen du anklickst.
+              Rechtsgrundlage ist unser berechtigtes Interesse, unsere Angebote
+              verständlich und auffindbar zu machen (Art. 6 Abs. 1 lit. f DSGVO).
+              Du kannst dem widersprechen, schreib uns dazu eine E-Mail.
             </p>
 
             <h2>Speicherung in deinem Browser</h2>
@@ -148,7 +168,7 @@ export default function Datenschutz() {
               Profilbildung findet nicht statt.
             </p>
 
-            <p className="legal-meta">Stand: Oktober 2026</p>
+            <p className="legal-meta">Stand: Dezember 2026</p>
           </div>
         </div>
       </section>
